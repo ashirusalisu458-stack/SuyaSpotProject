@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suya Spot</title>
+    
+	<link rel="stylesheet" href="beef.css">
+	
+	
+	</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">🔥 Suya Spot</div>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>BEEF PAGE</h1>
+
+            <p>
+                OUR TRADITIONALLY ROASTED CHICKEN IS THE BEST IN TOWN COME AND ENJOY THE CHICVKDEN YAWWA
+            </p>
+
+            <a href="#services" class="btn">Order Now</a>
+        </div>
+		</section>
+		<!-- Services -->
+    <section class="services" id="services">
+ 
+ <h2>Our Services</h2>
+ <div class="card-container">
+		 <div class="card">
+                <img src="beef 1.jpeg" alt="beef Suya">
+				
+<h3>Beef 1</h3>
+
+                <p>
+                   .
+                </p>
+
+                <!--  <a href="drinks.html">View</a>   -->
+				<h3>PRICE<button class="btn btn-primary">₦2500</button></h3>
+            </div>
+			
+			<div class="card">
+         <img src="beef 2.jpeg" alt="Chicken Suya">
+                <h3>Beef 2</h3>
+
+                <p>
+                    .
+                </p>
+
+          <!--  <a href="drinks.html">View</a>   -->
+				<h3>PRICE<button class="btn btn-primary">₦2500</button></h3>
+            </div>
+
+            <div class="card">
+                <img src="beef 3.jpeg" alt="Soft Drinks">
+
+                <h3>Beef 3</h3>
+
+                <p>
+                    
+					
+                </p>
+
+                <!--  <a href="drinks.html">View</a>   -->
+				<h3>PRICE<button class="btn btn-primary">₦2500</button></h3>
+            </div>
+
+        </div>
+    </section>
+	<h2> choose your chicken </h2>
+	
+	
+<label>
+<input type="checkbox" class="item" value="2500">
+chicken 1 - ₦2500
+</label> <br>
+
+<label>
+	<input type="checkbox" class="item" value="2500">
+	chicken 2 -  ₦2500
+	</label><br>
+	
+	<label>
+	<input type="checkbox" class="item" value="2500">
+	chicken 3 -  ₦2500
+	</label><br><br>
+	
+	<h3>total price: ₦<span id="total">0</span> </h3>
+	
+	
+	
+<h1> deliver details</h1>
+<form id="order form">
+
+<input type="text" id="Name" placeholder="Full Name"required>
+<small id="nameError"> </small>
+<br><br>
+
+<input type="tel" id="Phone" placeholder="Phone Number"required>
+<small id="phoneError"> </small>
+<br><br>
+
+<textarea id="address" placeholder="Delivery Address"required></textarea>
+<small id="addressError"> </small>
+<br><br>
+
+<button type="submit" id ="submit" onclick="showNotification()"> submit Order </button>
+</form>
+
+   
+    <!-- Footer -->
+    <footer>
+
+        <p>&copy; 2026 Suya Spot. All Rights Reserved.</p>
+
+    </footer>
+	<script src="beef.js"></script>
+
+</body>
+
+</html>

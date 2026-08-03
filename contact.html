@@ -1,0 +1,101 @@
+<!doctype html>
+<html>
+<head>
+           <title> contact </title>
+           <link rel="stylesheet" href="style.css">
+		   <style>
+		   body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+}
+.contact{
+    margin-bottom: 40px;
+}
+form{
+   
+    width:400px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+input, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    background:green;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkgreen;
+}
+
+.contact-info{
+    width:400px;
+    margin:20px auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+}
+
+		   </style>
+</head>
+<body>
+
+    <nav class = "contact">
+        <div class="logo">Contact Us</div>
+    
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+<form id="contactForm">
+
+<input type="text" id="name" placeholder="Your Name" required><br><br>
+
+<input type="email" id="email" placeholder="Your Email" required><br><br>
+
+<input type="tel" id="phone" placeholder="Phone Number" required><br><br>
+
+<textarea id="message" rows="5" placeholder="Your Message" required></textarea><br><br>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<div class="contact-info">
+    <h3>Our Contact Information</h3>
+    <p>📍 Address: Bosso, Minna, Niger State</p>
+    <p>📞 Phone: +234 801 234 5678</p>
+    <p>📧 Email: suyasupport@gmail.com</p>
+    <p>🕒 Opening Hours: 8:00 AM - 10:00 PM</p>
+</div>
+<script>
+document.getElementById("contactForm").addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("Thank you! Your message has been sent successfully.");
+
+    document.getElementById("contactForm").reset();
+
+});
+</script>
+</body>
+</html>
